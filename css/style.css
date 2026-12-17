@@ -1,0 +1,254 @@
+/* Mengatur tampilan dasar seluruh halaman */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #a67856; /* Warna latar belakang cokelat */
+    color: #8cc5f8; /* Warna teks biru muda */
+    position: relative;
+    overflow-x: hidden; /* Mencegah halaman bisa digeser ke samping */
+    padding-bottom: 80px;
+}
+
+/* Efek halus saat klik menu navigasi */
+html {
+    scroll-behavior: smooth;
+}
+
+/* ========== NAVBAR ========== */
+.navbar {
+    background-color: #9e7e67;
+    width: fit-content;
+    margin: 20px auto;
+    padding: 10px 25px;
+    border-radius: 25px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+    display: flex;
+    gap: 20px;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #8cc5f8;
+    font-weight: 600;
+    font-size: 14px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.navbar a:hover {
+    color: #ffffff;
+}
+
+/* ========== DEKORASI BINTANG ========== */
+.star {
+    position: absolute;
+    color: #8cc5f8;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);
+    z-index: 0; /* Berada di belakang konten */
+    pointer-events: none; /* Supaya tidak mengganggu saat klik tombol/link */
+}
+
+/* Mengatur posisi & ukuran tiap bintang */
+.s1 { top: 20px; left: 40px; font-size: 55px; transform: rotate(-15deg); }
+.s2 { top: 30px; right: 50px; font-size: 50px; transform: rotate(20deg); }
+.s3 { top: 150px; left: 25%; font-size: 40px; transform: rotate(10deg); }
+.s4 { top: 300px; right: 15%; font-size: 35px; transform: rotate(-20deg); }
+.s5 { top: 550px; left: 10%; font-size: 45px; transform: rotate(15deg); }
+.s6 { top: 750px; right: 8%; font-size: 50px; transform: rotate(-10deg); }
+.s7 { bottom: 350px; left: 15%; font-size: 45px; transform: rotate(12deg); }
+.s8 { bottom: 120px; right: 10%; font-size: 40px; transform: rotate(-18deg); }
+
+/* ========== SECTION UMUM ========== */
+.hero {
+    text-align: center;
+    padding: 80px 20px 60px;
+    position: relative;
+    z-index: 1;
+}
+
+.hero h1 {
+    font-size: 32px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);
+    line-height: 1.4;
+}
+
+.section {
+    max-width: 900px;
+    margin: 60px auto;
+    padding: 0 20px;
+    position: relative;
+    z-index: 1;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 26px;
+    margin-bottom: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+/* ========== ABOUT ========== */
+.about-container {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.subtitle {
+    text-align: center;
+    font-weight: bold;
+    font-size: 20px;
+    margin-bottom: 10px;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.about-photo img {
+    width: 220px;
+    height: 270px;
+    object-fit: cover;
+    border-radius: 25px;
+    background-color: #b58663; /* Warna kotak sementara saat foto kosong */
+    display: block;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.about-text {
+    max-width: 450px;
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.6;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* ========== SKILLS ========== */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-card {
+    width: 170px;
+    height: 85px;
+    background-color: #b58663;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.skill-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; /* Agar logo tidak terpotong */
+    padding: 8px;
+}
+
+/* ========== CERTIFICATIONS ========== */
+.cert-grid {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cert-card {
+    width: 240px;
+    height: 165px;
+    background-color: #b58663;
+    border-radius: 18px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+.cert-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ========== PROJECTS ========== */
+.project-grid {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    flex-wrap: wrap;
+}
+
+.project-item {
+    width: 340px;
+}
+
+.project-card {
+    width: 100%;
+    height: 200px;
+    background-color: #b58663;
+    border-radius: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.project-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-desc {
+    font-weight: bold;
+    font-size: 16px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.35);
+}
+
+/* ========== CONTACT ========== */
+.contact-form {
+    max-width: 650px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    background-color: #b58663;
+    border-radius: 15px;
+    padding: 15px 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.25);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Khusus kotak Pesan agar labelnya tetap di atas */
+.textarea-group {
+    align-items: flex-start;
+}
+
+.input-group label {
+    color: #8cc5f8;
+    font-weight: 600;
+    font-size: 16px;
+    white-space: nowrap; /* Agar tulisan tidak turun ke bawah */
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    color: #ffffff;
+    font-family: inherit;
+    resize: none; /* Supaya ukuran kotak pesan tidak berantakan */
+}
